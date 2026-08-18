@@ -20,10 +20,6 @@ I like to go beyond static design deliverables. I prototype, experiment with cod
 
 I care about the full loop: **understand the problem → simplify the system → design the experience → prototype it → learn from it**.
 
-## Portfolio
-
-🌐 **[jincao.us](https://jincao.us/)**
-
 Some of my professional work involves confidential enterprise products, so detailed case studies and internal product work are shared selectively rather than published directly on GitHub.
 
 ---
