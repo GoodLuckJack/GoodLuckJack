@@ -1,4 +1,4 @@
-# Jin Cao
+# GoodLuckJack (Jin Cao)
 
 **Product / UX Designer · Enterprise Systems · AI-assisted Workflows**
 
